@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="2019 Arnova Asia Design Assets & Guideline">
+    <meta name="author" content="">
+    <!-- social meta tag -->
+    <!-- Primary Meta Tags -->
+    <title>2019 ARNOVA-Asia Conference DESIGN Assets &amp; Guideline</title>
+    <meta name="title" content="2019 Arnova Asia Conference Design Assets & Guideline">
+    <meta name="description" content="">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://assets.arnova.project.solmag.tw">
+    <meta property="og:title" content="2019 Arnova Asia Design Assets & Guideline">
+    <meta property="og:description" content="2019 Arnova Asia Conference Design Assets & Guideline">
+    <meta property="og:image" content="http://assets.arnova.project.solmag.tw/i/mockup-poster.png">
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="http://assets.arnova.project.solmag.tw">
+    <meta property="twitter:title" content="2019 Arnova Asia Design Assets & Guideline">
+    <meta property="twitter:description" content="2019 Arnova Asia Conference Design Assets & Guideline">
+    <meta property="twitter:image" content="http://assets.arnova.project.solmag.tw/i/mockup-poster.png">
+    <!-- favcion -->
+    <link rel="apple-touch-icon" sizes="57x57" href="/ico/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/ico/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/ico/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/ico/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/ico/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/ico/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/ico/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/ico/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/ico/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/ico/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/ico/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/ico/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/ico/favicon-16x16.png">
+    <link rel="manifest" href="/ico/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ico/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Bootstrap core CSS -->
+    <link href="http://2019taspaa.project.solmag.tw/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom fonts for this template -->
+    <link href="http://2019taspaa.project.solmag.tw/vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="http://2019taspaa.project.solmag.tw/css/agency.css" rel="stylesheet">
+    <link href="css/cutomize-arnova.css" rel="stylesheet">
+</head>
+
+<body id="page-top" lang="cht" class="assets">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand js-scroll-trigger" href="#page-top">Arnova</a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                選單
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav text-uppercase ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#visual">視覺</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#color">用色</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#guideline">Guideline文件</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#LOGO">LOGO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#typography">字體</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#banner">橫幅</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#application">應用</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#poster">主視覺海報</a>
+                    </li>
+                    <!--
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#manual">大會手冊</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#proceedings">論文集</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#lampbanner">路燈旗</a>
+                    </li>-->
+                    <li class="nav-item">
+                        <a class="nav-link js-scroll-trigger" href="#posterguideline">海報發表</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Header -->
+    <header class="masthead">
+        <div class="container">
+            <div class="intro-text">
+                <div class="intro-lead-in">2019 Arnova Asia</div>
+                <div class="intro-heading text-uppercase"><span class="wf-hannari">Design Assets Guideline</span></div>
+                <a class="btn btn-primary btn-xl text-uppercase js-scroll-trigger" href="attach/guideline-arnova.pdf" download>下載Guideline</a>
+            </div>
+        </div>
+    </header>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <section id="visual">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">視覺</h2>
+                    <h3 class="section-subheading text-muted">Visual</h3>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <img class="img-fluid" src="i/inspiration-8.png">
+                            <figcaption class="figure-caption text-center">視覺發想：Actionability，取 A 意象</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <img class="img-fluid" src="i/inspiration-draft-8.png" class="figure-img img-fluid rounded" alt="">
+                            <figcaption class="figure-caption text-center">以 源石黑體 Light 字型中 A 字元角度，傾斜 X Y 軸</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <img class="img-fluid" src="i/visual-sketch-8.png" class="figure-img img-fluid rounded" alt="">
+                            <figcaption class="figure-caption text-center">以此線段做分割，所有視覺應用(直、橫)皆可使用。</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <img class="img-fluid" src="i/visual-1.png" class="figure-img img-fluid rounded" alt="">
+                            <figcaption class="figure-caption text-center">主視覺示意（橫）</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <img class="img-fluid" src="i/visual-2.png" class="figure-img img-fluid rounded" alt="">
+                            <figcaption class="figure-caption text-center">主視覺示意（直）</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="color">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption"  style="margin-bottom:5em;">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">配色</h2>
+                    <h3 class="section-subheading text-muted">color</h3>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-2">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <svg class="bd-placeholder-img rounded" width="200" height="200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" focusable="false" role="img" aria-label="Placeholder: 200x200"><title>#eb9f41</title><rect width="100%" height="100%" fill="#eb9f41" /><text x="50%" y="50%" fill="#fff" dy=".3em">#eb9f41</text></svg>
+                            <figcaption class="figure-caption text-center">#eb9f41
+                                <br>
+                                C 6
+                                <br>M 46
+                                <br>Y 78
+                                <br>K 0</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="text-center col-sm-2">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <svg class="bd-placeholder-img rounded" width="200" height="200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" focusable="false" role="img" aria-label="Placeholder: 200x200"><title>#1e8caf</title><rect width="100%" height="100%" fill="#1e8caf" /><text x="50%" y="50%" fill="#fff" dy=".3em">#1e8caf</text></svg>
+                            <figcaption class="figure-caption text-center">#1e8caf
+                                <br>C 78<br>
+                                M 31<br>
+                                Y 23<br>
+                                K 0</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="text-center col-sm-2">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <svg class="bd-placeholder-img rounded" width="200" height="200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" focusable="false" role="img" aria-label="Placeholder: 200x200"><title>#6ebbd0</title><rect width="100%" height="100%" fill="#6ebbd0" /><text x="50%" y="50%" fill="#fff" dy=".3em">#6ebbd0</text></svg>
+                            <figcaption class="figure-caption text-center">#6ebbd0
+                                <br>
+                                C 57
+                                <br>M 9
+                                <br>Y 16
+                                <br>K 0</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="text-center col-sm-2">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <svg class="bd-placeholder-img rounded" width="200" height="200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" focusable="false" role="img" aria-label="Placeholder: 200x200"><title>#f8f2eb</title><rect width="100%" height="100%" fill="#f8f2eb" /><text x="50%" y="50%" fill="#ccc" dy=".3em">#f8f2eb</text></svg>
+                            <figcaption class="figure-caption text-center">#f8f2eb
+                                <br>C 4
+                                <br>M 6
+                                <br>Y 8
+                                <br>K 0</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+
+            <div class="text-center col-sm-12">
+                <div class="text-center">
+                    <figure class="figure">
+                        <img class="img-fluid img-thumbnail" src="i/color-8.png" alt="">
+                        <figcaption class="figure-caption text-center">色彩比重</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="guideline">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">Guideline 文件</h2>
+                    <h3 class="section-subheading text-muted">Guideline</h3>
+                </div>
+            </div>
+            <div class="mockup"></div>
+            <div class="row justify-content-center">
+                <div class="text-right col-sm-3"><a href="attach/guideline-arnova.pdf" target="_blank"><img src="i/guideline-arnova_cover.png" class="img-fluid img-thumbnail"></a></div>
+            </div>
+    </section>
+    <section id="LOGO">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption" style="margin-bottom:5em;">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">LOGO</h2>
+                    <h3 class="section-subheading text-muted">logo</h3>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <img src="i/logo-mono-8.png">
+                            <figcaption class="figure-caption text-center">單色</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="text-center col-sm-6">
+                    <div class="text-center">
+                        <figure class="figure">
+                            <img src="i/logo-color-8.png">
+                            <figcaption class="figure-caption text-center">彩色</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="typography">
+        <div class="container-fluid"  style="padding-bottom:5em;">
+            <div class="row justify-content-center caption" style="margin-bottom:3em;">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">字體</h2>
+                    <h3 class="section-subheading text-muted">Typography</h3>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="text-right col-sm-6">
+                    <h4>源石黑體</h4><br><a href="https://github.com/minjiex/kaigen-gothic" target="_blank">https://github.com/minjiex/kaigen-gothic</a>
+                </div>
+                <div class="text-left col-sm-6"><img src="i/Arnova-typography-kaigen.png" alt="" class="img-fluid"></div>
+            </div>
+            <br>
+            <br>
+            <br>
+            <div class="row justify-content-center">
+                <div class="text-right col-sm-6">
+                    <h4>IBM Plex Sans</h4><a href="https://github.com/IBM/plex/releases/" target="_blank">https://github.com/IBM/plex/releases/</a>
+                </div>
+                <div class="text-left col-sm-6"><img src="i/Arnova-typography-ibmplexsans.png" alt="" class="img-fluid"></div>
+            </div>
+    </section>
+    <section id="banner">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">橫幅</h2>
+                    <h3 class="section-subheading text-muted">Banner</h3>
+                </div>
+            </div>
+            <div class="mockup"></div>
+            <div class="row justify-content-center">
+                <div class="text-center col-sm-6">
+                    <img src="https://www.arnova.org/resource/resmgr/arnova-asia/2019/webpage_banner_2019020415565.jpg" class="img-fluid img-thumbnail">
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <img src="i/banner-no-text-8.png" class="img-fluid img-thumbnail">
+                </div>
+            </div>
+    </section>
+    <section id="application">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption" style="margin-bottom:5em;">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">應用</h2>
+                    <h3 class="section-subheading text-muted">Application</h3>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="padding-bottom:5em;">
+                <div class="text-center col-sm-6">
+                    <figure class="figure">
+                        <img src="i/banner-8.png" class="img-fluid img-thumbnail">
+                        <figcaption class="figure-caption text-center">應用：橫式布條</figcaption>
+                    </figure>
+                </div>
+            </div>
+    </section>
+    <section id="poster">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">主視覺海報</h2>
+                    <h3 class="section-subheading text-muted">Poseter</h3>
+                </div>
+            </div>
+            <div class="mockup"></div>
+            <div class="row justify-content-center">
+                <div class="row justify-content-center">
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-final.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center">Poster</figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_2-portrait.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_2-portrait.png" download="">候選2</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_3-portrait.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_3-portrait.png" download="">候選3</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_4-portrait.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_4-portrait.png" download="">候選4</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_4-portrait-no-text.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_4-portrait-no-text.png" download="">候選4（無字應用）</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_5-landscape-no-text.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_5-landscape-no-text.png" download="">候選5（橫式）（無字應用，可用於識別證、指示）</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_5-landscape.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_5-landscape.png" download="">候選5（橫式）</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_6-portrait.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_6-portrait.png" download="">候選6（無字應用，可用於識別證、指示）</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_4-portrait-withphoto.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_6-portrait.png" download="">候選7（有照片襯底）</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-center col-sm-3">
+                        <figure class="figure"><img src="i/poster-A2_4-portrait-withphoto-nochinesetitle.png" alt="" class="img-fluid img-thumbnail">
+                            <figcaption class="figure-caption text-center"><a href="i/poster-A2_6-portrait.png" download="">候選8（有照片襯底無中文字）</a></figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!--
+    <section id="manual">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">大會手冊</h2>
+                    <h3 class="section-subheading text-muted">Conference Manual</h3>
+                </div>
+            </div>
+            <div class="mockup"></div>
+            <div class="row justify-content-center">
+                <div class="row justify-content-center">
+                    <div class="text-center col-sm-3"><img src="img/assets/manual-a4-2019_front.png" alt="" class="img-fluid img-thumbnail"></div>
+                    <div class="text-center col-sm-1 text-center"><img src="img/assets/manual-a4-2019_booklet.png" alt="" class="img-fluid img-thumbnail" style="height:400px;"></div>
+                    <div class="text-center col-sm-3"><img src="img/assets/manual-a4-2019_back.png" alt="" class="img-fluid img-thumbnail  float-left"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>-->
+    <!--
+    <section id="proceedings">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">論文集</h2>
+                    <h3 class="section-subheading text-muted">Proceedings</h3>
+                </div>
+            </div>
+            <div class="mockup"></div>
+            <div class="row justify-content-center">
+                <div class="row justify-content-center">
+                    <div class="text-center col-sm-3"><img src="img/assets/proceedings-front.png" alt="" class="img-fluid img-thumbnail  float-right"></div>
+                    <div class="text-center col-sm-1 text-center"><img src="img/assets/proceedings-booklet.png" alt="" class="img-fluid img-thumbnail" style="height:400px;"></div>
+                    <div class="text-center col-sm-3"><img src="img/assets/proceedings-back.png" alt="" class="img-fluid img-thumbnail  float-left"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>-->
+    <!--
+    <section id="lampbanner">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">路燈旗</h2>
+                    <h3 class="section-subheading text-muted">Lamp-Banner</h3>
+                </div>
+            </div>
+            <div class="mockup"></div>
+            <div class="row justify-content-center">
+                <div class="row justify-content-center">
+                    <div class="text-center col-sm-6"><img src="img/assets/taspaa-lamp-banner-01.png" style="height:600px" alt="" class="img-fluid img-thumbnail float-right"></div>
+                    <div class="text-center col-sm-6"><img src="img/assets/taspaa-lamp-banner-02.png" style="height:600px" alt="" class="img-fluid img-thumbnail float-left"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>-->
+    <section id="posterguideline">
+        <div class="container-fluid">
+            <div class="row justify-content-center caption">
+                <div class="col-lg-12 text-center ">
+                    <h2 class="section-heading text-uppercase">海報發表模板</h2>
+                    <h3 class="section-subheading text-muted">Poster presenter guidelines</h3>
+                </div>
+            </div>
+            <div class="mockup"></div>
+            <div class="row">
+                <div class="text-center col-sm-1"></div>
+                <div class="text-center col-sm-3"><a href="https://www.dropbox.com/s/kmar2opwbw40sct/ARNOVA%E6%B5%B7%E5%A0%B1%E7%99%BC%E8%A1%A8-%E4%B8%AD%E6%96%87.pptx?dl=0" target="_blank"><img src="i/poster-session-01.png" alt="" class="img-fluid img-thumbnail float-right"></a></div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-12">
+                    <ul class="list-inline small-text">
+                        <li class="list-inline-item">東海大學-行政管理暨政策學系<span class="hidden"> Department of Public Management and Policy, THU</span></li>
+                        <li class="list-inline-item">電話：+886-4-2359-0121轉36700～36702</li>
+                        <li class="list-inline-item">傳真：+886-4-2359-3843</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap core JavaScript -->
+    <script src="http://2019taspaa.project.solmag.tw/vendor/jquery/jquery.min.js"></script>
+    <script src="http://2019taspaa.project.solmag.tw/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Plugin JavaScript -->
+    <script src="http://2019taspaa.project.solmag.tw/vendor/jquery-easing/jquery.easing.min.js"></script>
+    <!-- Contact form JavaScript -->
+    <script src="http://2019taspaa.project.solmag.tw/js/jqBootstrapValidation.js"></script>
+    <script src="http://2019taspaa.project.solmag.tw/js/contact_me.js"></script>
+    <!-- Custom scripts for this template -->
+    <script src="http://2019taspaa.project.solmag.tw/js/agency.min.js"></script>
+    <script src="//instant.page/1.1.0" type="module" integrity="sha384-EwBObn5QAxP8f09iemwAJljc+sU+eUXeL9vSBw1eNmVarwhKk2F9vBEpaN9rsrtp"></script>
+</body>
+
+</html>
